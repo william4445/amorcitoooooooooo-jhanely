@@ -22,7 +22,7 @@ var doc=document,flower=doc.querySelector('.flower'),petalPartMarkup='<div class
   
   // Mensajes ultracortos para Jhanely
   const messages = [
-    'Amor mío...',
+    'Amor mío jhanely...',
     'Eres una chica...',
     'Linda...',
     'Tan maravillosa...',
