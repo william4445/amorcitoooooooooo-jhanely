@@ -90,7 +90,6 @@ var doc=document,flower=doc.querySelector('.flower'),petalPartMarkup='<div class
     var music = document.getElementById('bg-music');
     if (music) {
       music.currentTime = 0;
-      // Forzar que el audio no se detenga e ignorar restricciones de suspensión
       music.play().then(function() {
         console.log("Reproducción iniciada correctamente.");
       }).catch(function(error) {
@@ -129,7 +128,7 @@ var doc=document,flower=doc.querySelector('.flower'),petalPartMarkup='<div class
       function animateGalaxy() {
         ctx.clearRect(0, 0, galaxyCanvas.width, galaxyCanvas.height);
         let hue = 55; 
-        let speedFactor = 1.2; // Velocidad fija y constante para que la galaxia fluya sin cortes de audio
+        let speedFactor = 1.2; 
         
         for (let dot of dots) {
           ctx.beginPath();
